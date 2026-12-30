@@ -17,7 +17,6 @@ export function App() {
   const navigate = useNavigate();
 
   // TODO 1. Замените заглушку на useEffect с fetch('/posters.json').
-  // После ответа или ошибки завершите загрузку. Повтор запускается при изменении attempt.
 
 useEffect(() => {
   setLoading(true);
